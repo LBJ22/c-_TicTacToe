@@ -1,0 +1,9 @@
+- define array for storing values for the board
+- get functionality for altering between player 1 and 2
+- - while loop for while(inPlay)
+- -  variable for tracking whether go is odd or even
+- - console read line to get value of grid space from player
+- - convert grid space into array location
+- - check if empty
+- -  if empty - fill with symbol
+- - - check if a row, column or diagonal has been completed
